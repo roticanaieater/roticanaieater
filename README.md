@@ -1,16 +1,24 @@
-## Hi there 👋
+<div align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=vscode,html,css,js,svg,tailwind,laravel,php,mysql&theme=dark" />
+  </a>
+  
+  ###
+  
+  <a href="https://www.reddit.com/user/Mas_Dappa/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=mas_dappa&logo=reddit&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
+  </a>
+  <a href="https://discordapp.com/users/481030507468161024" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
+  </a>
+  <a href="https://open.spotify.com/user/31kyphsseufalvl7roti3qs6z754?si=70835ba09cc34e48" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=dappa!&logo=spotify&label=&color=29903b&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="spotify logo"  />
+  </a>
+  <a href="https://steamcommunity.com/id/daffarhxnn/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=daffarhxnn&logo=steam&label=&color=171a21&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="steam logo"  />
+  </a>
+</div>
 
-<!--
-**roticanaieater/roticanaieater** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img align="right" src="https://media.tenor.com/3A4Qn-FeFOUAAAAi/juno-ow2.gif"/>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Spotify recently played](https://spotify-recently-played-readme.vercel.app/api?user=31kyphsseufalvl7roti3qs6z754)
