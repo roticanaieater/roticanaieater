@@ -6,10 +6,10 @@
   ###
   
   <a href="https://www.reddit.com/user/Mas_Dappa/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=mas_dappa&logo=reddit&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
+    <img src="https://img.shields.io/static/v1?message=mas_dappa&logo=reddit&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="reddit logo"  />
   </a>
   <a href="https://discordapp.com/users/481030507468161024" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
+    <img src="https://img.shields.io/static/v1?message=dawgdammit&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
   </a>
   <a href="https://open.spotify.com/user/31kyphsseufalvl7roti3qs6z754?si=70835ba09cc34e48" target="_blank">
     <img src="https://img.shields.io/static/v1?message=dappa!&logo=spotify&label=&color=29903b&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="spotify logo"  />
