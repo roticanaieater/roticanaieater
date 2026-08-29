@@ -21,4 +21,7 @@
 
 <img align="right" src="https://media.tenor.com/3A4Qn-FeFOUAAAAi/juno-ow2.gif"/>
 
+![Repo History](https://github-readme-stats-eight-theta.vercel.app/api?username=roticanaieater&layout=compact&theme=tokyonight&hide_border=true) <br>
+![My Favorite Language](https://github-stats-extended.vercel.app/api/top-langs/?username=roticanaieater&layout=pie&hide_border=true&theme=tokyonight&langs_count=14)
+
 ![Spotify recently played](https://spotify-recently-played-readme.vercel.app/api?user=31kyphsseufalvl7roti3qs6z754)
