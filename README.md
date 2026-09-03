@@ -19,7 +19,7 @@
   </a>
 </div>
 
-<img align="right" src="https://media.tenor.com/3A4Qn-FeFOUAAAAi/juno-ow2.gif"/> 
+<img align="right" height="250" src="https://media1.tenor.com/m/0JmgBDo-9XsAAAAC/listening-mlp.gif"/> 
 
 ![Repo History](https://github-readme-stats-eight-theta.vercel.app/api?username=roticanaieater&layout=compact&theme=tokyonight&hide_border=true) <br>
 ![My Favorite Language](https://github-stats-extended.vercel.app/api/top-langs/?username=roticanaieater&layout=pie&hide_border=true&theme=tokyonight&langs_count=14)
