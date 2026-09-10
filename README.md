@@ -19,8 +19,8 @@
   </a>
 </div>
 
-<img align="right" height="250" src="https://media1.tenor.com/m/0JmgBDo-9XsAAAAC/listening-mlp.gif"/> 
 
-![Repo History](https://github-readme-stats-eight-theta.vercel.app/api?username=roticanaieater&layout=compact&theme=tokyonight&hide_border=true) <br>
-![My Favorite Language](https://github-stats-extended.vercel.app/api/top-langs/?username=roticanaieater&layout=pie&hide_border=true&theme=tokyonight&langs_count=14)
+![Mas Daffa's Activity Graph](https://github-readme-activity-graph-virid-nu.vercel.app//graph?username=roticanaieater&theme=react-dark)
+
 ![Spotify recently played](https://spotify-recently-played-readme.vercel.app/api?user=31kyphsseufalvl7roti3qs6z754)
+<img align="right" height="300" src="https://media1.tenor.com/m/0JmgBDo-9XsAAAAC/listening-mlp.gif"/> 
