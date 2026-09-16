@@ -29,3 +29,4 @@
 
 ![Spotify recently played](https://spotify-recently-played-readme.vercel.app/api?user=31kyphsseufalvl7roti3qs6z754)
 <img align="right" height="300" src="https://media1.tenor.com/m/0JmgBDo-9XsAAAAC/listening-mlp.gif"/> 
+<img align="right" src="https://media1.tenor.com/m/Cc8vR-BfW1YAAAAd/clash-royale-ai.gif"/> 
