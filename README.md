@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,html,css,js,svg,tailwind,laravel,php,mysql&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=vscode,html,css,js,svg,tailwind,laravel,php,mysql,cpp,python,flutter&perline=6&theme=dark" />
   </a>
   
   ###
@@ -17,7 +17,12 @@
   <a href="https://steamcommunity.com/id/daffarhxnn/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=daffarhxnn&logo=steam&label=&color=171a21&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="steam logo"  />
   </a>
+
+###
+  
+  life is <img src="https://skillicons.dev/icons?i=azure,wordpress,css,svelte,anaconda,gmail,elasticsearch&theme=dark" />
 </div>
+
 
 
 ![Mas Daffa's Activity Graph](https://github-readme-activity-graph-virid-nu.vercel.app//graph?username=roticanaieater&theme=react-dark)
