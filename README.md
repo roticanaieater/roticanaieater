@@ -20,7 +20,6 @@
 
 ###
   
-  life is <img src="https://skillicons.dev/icons?i=azure,wordpress,css,svelte,anaconda,gmail,elasticsearch&theme=dark" />
 </div>
 
 
