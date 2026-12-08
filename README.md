@@ -2,7 +2,7 @@
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,html,css,js,svg,tailwind,laravel,php,mysql&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=vscode,html,css,js,svg,tailwind,laravel,python,mysql&theme=dark" />
   </a>
   
 </div>
