@@ -12,6 +12,13 @@
 ![Mas Daffa's Activity Graph](https://github-readme-activity-graph-virid-nu.vercel.app//graph?username=roticanaieater&theme=react-dark)
 
 <div align="center">
+
+<a href="https://wakatime.com/@d1fb1588-a453-4625-9242-c80d89a27fce">
+  <img src="https://wakatime.com/badge/user/d1fb1588-a453-4625-9242-c80d89a27fce.svg" alt="Total time coded since Dec 27 2026" />
+</a>
+</div>
+<br/>
+<div align="center">
   <a href="https://www.linkedin.com/in/daffa-ahmad-farhan/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
