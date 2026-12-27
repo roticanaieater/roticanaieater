@@ -15,6 +15,7 @@
 
 <a href="https://wakatime.com/@d1fb1588-a453-4625-9242-c80d89a27fce">
   <img src="https://wakatime.com/badge/user/d1fb1588-a453-4625-9242-c80d89a27fce.svg" alt="Total time coded since Dec 27 2026" />
+   <img src="https://komarev.com/ghpvc/?username=roticanaieater&label=Profile+Views&color=365643&style=flat" alt="roticanaieater Views" />
 </a>
 </div>
 <br/>
@@ -38,9 +39,8 @@
   <a href="https://open.spotify.com/user/31kyphsseufalvl7roti3qs6z754?si=2f2b8446f4324a8c" target="_blank">
     <img src="https://img.shields.io/badge/Spotify-1ED760?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify" />
   </a>
-</div>
-
+</div
 
 <!-- ![Spotify recently played](https://spotify-recently-played-readme.vercel.app/api?user=31kyphsseufalvl7roti3qs6z754)
 <img align="right" height="300" src="https://media1.tenor.com/m/0JmgBDo-9XsAAAAC/listening-mlp.gif"/> 
-<img align="right" src="https://media1.tenor.com/m/Cc8vR-BfW1YAAAAd/clash-royale-ai.gif"/> -->
+<img align="right" src="https://media1.tenor.com/m/Cc8vR-BfW1YAAAAd/clash-royale-ai.gif"/>
